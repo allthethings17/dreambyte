@@ -1,0 +1,39 @@
+/* Специфікація Dreambyte: ЛР1, варіант 13. */
+:root {
+  --color-bg: #ffffff;
+  --color-text: #17212b;
+  --color-accent: #245b8a;
+  --color-muted: #536170;
+  --color-line: color-mix(in srgb, var(--color-text) 22%, var(--color-bg));
+  --color-hover: color-mix(in srgb, var(--color-accent) 85%, var(--color-text));
+  --font-title: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --size-small: 14px;
+  --size-base: 16px;
+  --size-copy: 18px;
+  --size-card: 24px;
+  --size-section: 32px;
+  --size-title: clamp(32px, 5vw, 48px);
+  --line-body: 1.5;
+  --line-title: 1.15;
+  --weight-medium: 500;
+  --weight-bold: 700;
+  --tracking: 0.06em;
+  --step: 8px;
+  --space-1: var(--step);
+  --space-2: calc(var(--step) * 2);
+  --space-3: calc(var(--step) * 3);
+  --space-4: calc(var(--step) * 4);
+  --space-6: calc(var(--step) * 6);
+  --container: 1200px;
+  --copy-width: 640px;
+  --radius: 4px;
+  --border: 1px;
+  --focus-width: 2px;
+  --lift: -2px;
+  --motion-fast: 160ms;
+  --motion-reveal: 500ms;
+  --delay-one: 100ms;
+  --delay-two: 200ms;
+  --delay-three: 300ms;
+}
