@@ -64,3 +64,8 @@ th, td { border: var(--border) solid var(--color-line); padding: var(--space-1);
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .hero-eyebrow, .hero-title, .hero-description, .hero-action { opacity: 1; transform: none; }
 }
+
+.skip-link { position: absolute; top: 0; left: 0; z-index: 2; transform: translateY(-120%); padding: var(--space-2); color: var(--color-bg); background: var(--color-accent); }
+.skip-link:focus { transform: none; }
+.main-nav-link { display: inline-flex; align-items: center; min-height: 40px; }
+#main-content { scroll-margin-top: 1rem; }

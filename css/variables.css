@@ -6,8 +6,8 @@
   --color-muted: #536170;
   --color-line: color-mix(in srgb, var(--color-text) 22%, var(--color-bg));
   --color-hover: color-mix(in srgb, var(--color-accent) 85%, var(--color-text));
-  --font-title: "Space Grotesk", sans-serif;
-  --font-body: "Inter", sans-serif;
+  --font-title: system-ui, sans-serif;
+  --font-body: system-ui, sans-serif;
   --size-small: 14px;
   --size-base: 16px;
   --size-copy: 18px;
