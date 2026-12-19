@@ -25,6 +25,7 @@ dreambyte/
 ├── favicon.svg
 ├── sitemap.xml
 ├── robots.txt
+├── google27d6d28d506a59b3.html   підтвердження прав у Search Console
 ├── .nojekyll           вимикає обробку Jekyll на GitHub Pages
 └── .gitignore
 ```
